@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" font-family="Inter, system-ui, sans-serif">
+  <title>Alethea Protocol — Sceau de signature</title>
+  <desc>Sceau circulaire Alethea, marque visuelle de la signature on-chain. Usage libre sous CC-BY 4.0.</desc>
+
+  <rect width="200" height="200" fill="#000000"/>
+
+  <defs>
+    <path id="seal-outer-path" d="M 100,100 m -88,0 a 88,88 0 1,1 176,0 a 88,88 0 1,1 -176,0"/>
+  </defs>
+
+  <circle cx="100" cy="100" r="94" fill="none" stroke="rgba(0,126,237,0.35)" stroke-width="0.6"/>
+  <circle cx="100" cy="100" r="88" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="0.6"/>
+
+  <text fill="rgba(255,255,255,0.55)" font-size="8" letter-spacing="4">
+    <textPath href="#seal-outer-path" startOffset="0">ALETHEA · SIGNED · ON-CHAIN · VERIFIED · ALETHEA · SIGNED · ON-CHAIN · VERIFIED</textPath>
+  </text>
+
+  <circle cx="100" cy="100" r="64" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="0.6"/>
+  <circle cx="100" cy="100" r="58" fill="none" stroke="rgba(0,126,237,0.25)" stroke-width="0.4" stroke-dasharray="2 4"/>
+
+  <line x1="100" y1="44" x2="100" y2="56" stroke="rgba(255,255,255,0.35)" stroke-width="0.6"/>
+  <line x1="100" y1="144" x2="100" y2="156" stroke="rgba(255,255,255,0.35)" stroke-width="0.6"/>
+  <line x1="44" y1="100" x2="56" y2="100" stroke="rgba(255,255,255,0.35)" stroke-width="0.6"/>
+  <line x1="144" y1="100" x2="156" y2="100" stroke="rgba(255,255,255,0.35)" stroke-width="0.6"/>
+
+  <circle cx="100" cy="100" r="3.5" fill="#007eed"/>
+  <circle cx="100" cy="100" r="10" fill="none" stroke="rgba(0,126,237,0.4)" stroke-width="0.6"/>
+  <text x="100" y="120" text-anchor="middle" fill="rgba(255,255,255,0.75)" font-size="7" letter-spacing="2">ALETHEA</text>
+  <text x="100" y="132" text-anchor="middle" fill="rgba(255,255,255,0.4)" font-size="5" letter-spacing="1.5">PROTOCOL</text>
+</svg>

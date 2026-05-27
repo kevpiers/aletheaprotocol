@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" font-family="Inter, system-ui, sans-serif">
+  <title>Alethea Protocol — Architecture en couches</title>
+  <desc>Architecture en 5 couches du protocole Alethea, modèle TCP/IP : L0 Registre (chain-agnostic), L1 Identité, L2 Signature, L3 Vérification, L4 Application. Chaque couche peut évoluer indépendamment. CC-BY 4.0.</desc>
+
+  <rect width="720" height="540" fill="#000000"/>
+  <text x="20" y="528" fill="rgba(255,255,255,0.25)" font-size="10" letter-spacing="1.5">aletheaprotocol.fr · CC-BY 4.0</text>
+
+  <text x="40" y="36" fill="rgba(0,126,237,0.9)" font-size="11" letter-spacing="2">ARCHITECTURE EN COUCHES</text>
+  <text x="40" y="60" fill="rgba(255,255,255,0.95)" font-size="20" letter-spacing="-0.2">Modèle empilé, chaque couche est interchangeable.</text>
+
+  <g font-family="Inter, system-ui, sans-serif">
+    <!-- L4 Application -->
+    <g>
+      <rect x="40" y="100" width="640" height="70" rx="6" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.18)"/>
+      <text x="60" y="124" fill="rgba(0,126,237,0.9)" font-size="11" letter-spacing="2">L4</text>
+      <text x="100" y="124" fill="rgba(255,255,255,0.95)" font-size="16" letter-spacing="-0.1">Application</text>
+      <text x="60" y="152" fill="rgba(255,255,255,0.55)" font-size="12">Wallets utilisateurs, plugins navigateurs, intégrations rédaction, SDK</text>
+    </g>
+
+    <!-- L3 Vérification -->
+    <g>
+      <rect x="40" y="180" width="640" height="70" rx="6" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.18)"/>
+      <text x="60" y="204" fill="rgba(0,126,237,0.9)" font-size="11" letter-spacing="2">L3</text>
+      <text x="100" y="204" fill="rgba(255,255,255,0.95)" font-size="16" letter-spacing="-0.1">Vérification</text>
+      <text x="60" y="232" fill="rgba(255,255,255,0.55)" font-size="12">Matching multi-empreintes, résolution conflits, interop C2PA</text>
+    </g>
+
+    <!-- L2 Signature -->
+    <g>
+      <rect x="40" y="260" width="640" height="70" rx="6" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.18)"/>
+      <text x="60" y="284" fill="rgba(0,126,237,0.9)" font-size="11" letter-spacing="2">L2</text>
+      <text x="100" y="284" fill="rgba(255,255,255,0.95)" font-size="16" letter-spacing="-0.1">Signature</text>
+      <text x="60" y="312" fill="rgba(255,255,255,0.55)" font-size="12">ECDSA secp256k1 ou Ed25519, format canonique, encodage JSON-LD</text>
+    </g>
+
+    <!-- L1 Identité -->
+    <g>
+      <rect x="40" y="340" width="640" height="70" rx="6" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.18)"/>
+      <text x="60" y="364" fill="rgba(0,126,237,0.9)" font-size="11" letter-spacing="2">L1</text>
+      <text x="100" y="364" fill="rgba(255,255,255,0.95)" font-size="16" letter-spacing="-0.1">Identité</text>
+      <text x="60" y="392" fill="rgba(255,255,255,0.55)" font-size="12">Niveaux 0-4, providers eIDAS, FranceConnect, KYC certifiés, hash d'identité</text>
+    </g>
+
+    <!-- L0 Registre -->
+    <g>
+      <rect x="40" y="420" width="640" height="70" rx="6" fill="rgba(0,126,237,0.08)" stroke="rgba(0,126,237,0.55)"/>
+      <text x="60" y="444" fill="rgba(0,126,237,0.9)" font-size="11" letter-spacing="2">L0</text>
+      <text x="100" y="444" fill="rgba(255,255,255,0.95)" font-size="16" letter-spacing="-0.1">Registre (chain-agnostic)</text>
+      <text x="60" y="472" fill="rgba(255,255,255,0.55)" font-size="12">Profils Polygon, Base, Ethereum L1, Solana, ou registre non-blockchain compatible</text>
+    </g>
+  </g>
+</svg>

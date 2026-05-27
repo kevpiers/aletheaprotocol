@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" font-family="Inter, system-ui, sans-serif">
+  <title>Alethea Protocol — Les 5 rôles de signature</title>
+  <desc>Les 5 rôles graduels de signature Alethea : Auteur, Acteur, Témoin, Diffuseur, Réfutation (Reclaim). Chaque rôle engage une responsabilité distincte. CC-BY 4.0.</desc>
+
+  <rect width="900" height="360" fill="#000000"/>
+  <text x="20" y="348" fill="rgba(255,255,255,0.25)" font-size="10" letter-spacing="1.5">aletheaprotocol.fr · CC-BY 4.0</text>
+
+  <text x="40" y="40" fill="rgba(0,126,237,0.9)" font-size="11" letter-spacing="2">LES 5 RÔLES DE SIGNATURE</text>
+
+  <g font-family="Inter, system-ui, sans-serif">
+    <g>
+      <rect x="40" y="70" width="160" height="220" rx="6" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.18)"/>
+      <text x="56" y="96" fill="rgba(0,126,237,0.9)" font-size="10" letter-spacing="2">RÔLE 01</text>
+      <text x="56" y="124" fill="rgba(255,255,255,0.95)" font-size="16" letter-spacing="-0.1">Auteur</text>
+      <text x="56" y="160" fill="rgba(255,255,255,0.55)" font-size="11">Je suis le créateur</text>
+      <text x="56" y="176" fill="rgba(255,255,255,0.55)" font-size="11">de ce contenu.</text>
+      <text x="56" y="240" fill="rgba(255,255,255,0.4)" font-size="10">Signature à la création.</text>
+      <text x="56" y="256" fill="rgba(255,255,255,0.4)" font-size="10">Engage intention</text>
+      <text x="56" y="272" fill="rgba(255,255,255,0.4)" font-size="10">éditoriale.</text>
+    </g>
+
+    <g>
+      <rect x="210" y="70" width="160" height="220" rx="6" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.18)"/>
+      <text x="226" y="96" fill="rgba(0,126,237,0.9)" font-size="10" letter-spacing="2">RÔLE 02</text>
+      <text x="226" y="124" fill="rgba(255,255,255,0.95)" font-size="16" letter-spacing="-0.1">Acteur</text>
+      <text x="226" y="160" fill="rgba(255,255,255,0.55)" font-size="11">Je figure dans ce</text>
+      <text x="226" y="176" fill="rgba(255,255,255,0.55)" font-size="11">contenu, je l'assume.</text>
+      <text x="226" y="240" fill="rgba(255,255,255,0.4)" font-size="10">Personne visible</text>
+      <text x="226" y="256" fill="rgba(255,255,255,0.4)" font-size="10">ou audible dans</text>
+      <text x="226" y="272" fill="rgba(255,255,255,0.4)" font-size="10">le contenu.</text>
+    </g>
+
+    <g>
+      <rect x="380" y="70" width="160" height="220" rx="6" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.18)"/>
+      <text x="396" y="96" fill="rgba(0,126,237,0.9)" font-size="10" letter-spacing="2">RÔLE 03</text>
+      <text x="396" y="124" fill="rgba(255,255,255,0.95)" font-size="16" letter-spacing="-0.1">Témoin</text>
+      <text x="396" y="160" fill="rgba(255,255,255,0.55)" font-size="11">J'étais présent</text>
+      <text x="396" y="176" fill="rgba(255,255,255,0.55)" font-size="11">à l'événement.</text>
+      <text x="396" y="240" fill="rgba(255,255,255,0.4)" font-size="10">Atteste la véracité</text>
+      <text x="396" y="256" fill="rgba(255,255,255,0.4)" font-size="10">d'un événement.</text>
+      <text x="396" y="272" fill="rgba(255,255,255,0.4)" font-size="10">Clé pour le journalisme.</text>
+    </g>
+
+    <g>
+      <rect x="550" y="70" width="160" height="220" rx="6" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.18)"/>
+      <text x="566" y="96" fill="rgba(0,126,237,0.9)" font-size="10" letter-spacing="2">RÔLE 04</text>
+      <text x="566" y="124" fill="rgba(255,255,255,0.95)" font-size="16" letter-spacing="-0.1">Diffuseur</text>
+      <text x="566" y="160" fill="rgba(255,255,255,0.55)" font-size="11">Je relaie et j'assume</text>
+      <text x="566" y="176" fill="rgba(255,255,255,0.55)" font-size="11">la sélection.</text>
+      <text x="566" y="240" fill="rgba(255,255,255,0.4)" font-size="10">Média, plateforme,</text>
+      <text x="566" y="256" fill="rgba(255,255,255,0.4)" font-size="10">compte à forte</text>
+      <text x="566" y="272" fill="rgba(255,255,255,0.4)" font-size="10">audience.</text>
+    </g>
+
+    <g>
+      <rect x="720" y="70" width="160" height="220" rx="6" fill="rgba(0,126,237,0.08)" stroke="rgba(0,126,237,0.55)"/>
+      <text x="736" y="96" fill="rgba(0,126,237,0.9)" font-size="10" letter-spacing="2">RÔLE 05</text>
+      <text x="736" y="124" fill="rgba(255,255,255,0.95)" font-size="16" letter-spacing="-0.1">Réfutation</text>
+      <text x="736" y="160" fill="rgba(255,255,255,0.55)" font-size="11">Ce contenu me met</text>
+      <text x="736" y="176" fill="rgba(255,255,255,0.55)" font-size="11">en scène, je le conteste.</text>
+      <text x="736" y="240" fill="rgba(0,126,237,0.85)" font-size="10">Apport conceptuel.</text>
+      <text x="736" y="256" fill="rgba(255,255,255,0.4)" font-size="10">Signature a posteriori,</text>
+      <text x="736" y="272" fill="rgba(255,255,255,0.4)" font-size="10">propagation auto.</text>
+    </g>
+  </g>
+</svg>

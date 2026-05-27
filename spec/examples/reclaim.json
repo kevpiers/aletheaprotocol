@@ -1,0 +1,34 @@
+{
+  "@context": "https://aletheaprotocol.com/contexts/v0.1",
+  "@type": "AletheaSignature",
+  "signer": {
+    "identity": "did:eidas-fr:public-figure-jane-doe",
+    "identityLevel": "high",
+    "identityProvider": "FranceConnect"
+  },
+  "content": {
+    "mediaType": "video/mp4",
+    "fingerprints": {
+      "sha256": "ff00ee11dd22cc33bb44aa5599668877aabbccddeeff00112233445566778899",
+      "phash": [
+        "b8c1d2e3f4a5b6c7",
+        "b9c2d3e4f5a6b7c8",
+        "bac3d4e5f6a7b8c9"
+      ]
+    }
+  },
+  "role": "reclaim",
+  "contextHash": "5e4d3c2b1a0987654321fedcba0987654321fedcba0987654321fedcba0987",
+  "contextUri": "https://aletheaprotocol.com/rebuttals/jane-doe-2026-05-27.json",
+  "timestamp": "2026-05-27T18:45:00Z",
+  "signature": {
+    "algorithm": "Ed25519",
+    "value": "Rr1Ss2Tt3Uu4Vv5Ww6Xx7Yy8Zz9Aa0Bb1Cc2Dd3Ee4Ff5Gg6Hh7Ii8Jj9Kk0Ll1Mm2Nn3"
+  },
+  "registry": {
+    "chain": "polygon-pos-v1",
+    "txHash": "0xd4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5",
+    "blockNumber": 71240000
+  },
+  "_comment": "The contextUri points to a rebuttal document explaining why this content is contested. The contextHash is the SHA-256 of the canonical JSON form of that document. Verifiers display the rebuttal alongside the original content via perceptual fingerprint matching."
+}

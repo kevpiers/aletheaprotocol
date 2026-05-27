@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 720" font-family="Inter, system-ui, sans-serif">
+  <title>Alethea Protocol — Flow de signature</title>
+  <desc>Les 8 étapes de la signature Alethea : personne, vérification d'identité, génération de clés, upload contenu local, calcul des empreintes, choix du rôle, signature locale, enregistrement on-chain. Schéma CC-BY 4.0.</desc>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="rgba(0,126,237,0.7)"/>
+    </marker>
+  </defs>
+
+  <rect width="540" height="720" fill="#000000"/>
+  <text x="20" y="710" fill="rgba(255,255,255,0.25)" font-size="10" letter-spacing="1.5">aletheaprotocol.fr · CC-BY 4.0</text>
+
+  <g font-family="Inter, system-ui, sans-serif">
+    <!-- Step 1 -->
+    <g transform="translate(0, 0)">
+      <rect x="40" y="30" width="460" height="60" rx="6" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.18)"/>
+      <text x="64" y="54" fill="rgba(0,126,237,0.9)" font-size="10" letter-spacing="2">01</text>
+      <text x="64" y="74" fill="rgba(255,255,255,0.95)" font-size="14" letter-spacing="-0.1">Personne ou organisation</text>
+      <line x1="270" y1="90" x2="270" y2="108" stroke="rgba(0,126,237,0.55)" marker-end="url(#arrow)"/>
+    </g>
+    <g transform="translate(0, 78)">
+      <rect x="40" y="30" width="460" height="60" rx="6" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.18)"/>
+      <text x="64" y="54" fill="rgba(0,126,237,0.9)" font-size="10" letter-spacing="2">02</text>
+      <text x="64" y="74" fill="rgba(255,255,255,0.95)" font-size="14" letter-spacing="-0.1">Vérification identité (niveau 1 à 4)</text>
+      <line x1="270" y1="90" x2="270" y2="108" stroke="rgba(0,126,237,0.55)" marker-end="url(#arrow)"/>
+    </g>
+    <g transform="translate(0, 156)">
+      <rect x="40" y="30" width="460" height="60" rx="6" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.18)"/>
+      <text x="64" y="54" fill="rgba(0,126,237,0.9)" font-size="10" letter-spacing="2">03</text>
+      <text x="64" y="74" fill="rgba(255,255,255,0.95)" font-size="14" letter-spacing="-0.1">Génération paire de clés (secp256k1 / Ed25519)</text>
+      <line x1="270" y1="90" x2="270" y2="108" stroke="rgba(0,126,237,0.55)" marker-end="url(#arrow)"/>
+    </g>
+    <g transform="translate(0, 234)">
+      <rect x="40" y="30" width="460" height="60" rx="6" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.18)"/>
+      <text x="64" y="54" fill="rgba(0,126,237,0.9)" font-size="10" letter-spacing="2">04</text>
+      <text x="64" y="74" fill="rgba(255,255,255,0.95)" font-size="14" letter-spacing="-0.1">Upload contenu local, jamais transmis</text>
+      <line x1="270" y1="90" x2="270" y2="108" stroke="rgba(0,126,237,0.55)" marker-end="url(#arrow)"/>
+    </g>
+    <g transform="translate(0, 312)">
+      <rect x="40" y="30" width="460" height="60" rx="6" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.18)"/>
+      <text x="64" y="54" fill="rgba(0,126,237,0.9)" font-size="10" letter-spacing="2">05</text>
+      <text x="64" y="74" fill="rgba(255,255,255,0.95)" font-size="14" letter-spacing="-0.1">Calcul des empreintes côté client</text>
+      <line x1="270" y1="90" x2="270" y2="108" stroke="rgba(0,126,237,0.55)" marker-end="url(#arrow)"/>
+    </g>
+    <g transform="translate(0, 390)">
+      <rect x="40" y="30" width="460" height="60" rx="6" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.18)"/>
+      <text x="64" y="54" fill="rgba(0,126,237,0.9)" font-size="10" letter-spacing="2">06</text>
+      <text x="64" y="74" fill="rgba(255,255,255,0.95)" font-size="14" letter-spacing="-0.1">Choix du rôle de signature (Auteur, Acteur, Témoin, Diffuseur, Reclaim)</text>
+      <line x1="270" y1="90" x2="270" y2="108" stroke="rgba(0,126,237,0.55)" marker-end="url(#arrow)"/>
+    </g>
+    <g transform="translate(0, 468)">
+      <rect x="40" y="30" width="460" height="60" rx="6" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.18)"/>
+      <text x="64" y="54" fill="rgba(0,126,237,0.9)" font-size="10" letter-spacing="2">07</text>
+      <text x="64" y="74" fill="rgba(255,255,255,0.95)" font-size="14" letter-spacing="-0.1">Signature cryptographique locale</text>
+      <line x1="270" y1="90" x2="270" y2="108" stroke="rgba(0,126,237,0.55)" marker-end="url(#arrow)"/>
+    </g>
+    <g transform="translate(0, 546)">
+      <rect x="40" y="30" width="460" height="60" rx="6" fill="rgba(0,126,237,0.06)" stroke="rgba(0,126,237,0.5)"/>
+      <text x="64" y="54" fill="rgba(0,126,237,0.9)" font-size="10" letter-spacing="2">08</text>
+      <text x="64" y="74" fill="rgba(255,255,255,0.95)" font-size="14" letter-spacing="-0.1">Enregistrement on-chain (transaction signée)</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+{
+  "@context": "https://aletheaprotocol.com/contexts/v0.1",
+  "@type": "AletheaSignature",
+  "signer": {
+    "identity": "did:eidas-be:press-officer-bnp-paribas-001",
+    "identityLevel": "high",
+    "identityProvider": "itsme"
+  },
+  "content": {
+    "mediaType": "application/pdf",
+    "fingerprints": {
+      "sha256": "abcdef1234567890abcdef1234567890abcdef1234567890abcdef1234567890"
+    }
+  },
+  "role": "author",
+  "contextHash": "1111aaaa2222bbbb3333cccc4444dddd5555eeee6666ffff7777aaaa8888bbbb",
+  "contextUri": "https://bnpparibas.com/press/2026-05-q2-results-release.json",
+  "timestamp": "2026-05-27T07:00:00Z",
+  "signature": {
+    "algorithm": "ECDSA-P256",
+    "value": "30440220abcdef1234567890abcdef1234567890abcdef1234567890abcdef0220fedcba0987654321fedcba0987654321fedcba0987654321fedcba"
+  },
+  "registry": {
+    "chain": "ethereum-v1",
+    "txHash": "0xe5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6",
+    "blockNumber": 19900000
+  },
+  "_comment": "A signed press release PDF. The contextHash binds it to a structured release metadata file (embargo time, distribution list, related disclosures) hosted on the company's site. Both must validate together."
+}

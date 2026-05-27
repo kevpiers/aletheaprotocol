@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/kevpiers/aletheaprotocol/security/policy
+    about: Do not open a public issue for security reports. See the security policy.
+  - name: General contact
+    url: https://aletheaprotocol.com/contact
+    about: Press, partnerships, pilot proposals, anything not code-related.
+  - name: Read the RFC process first
+    url: https://aletheaprotocol.com/process
+    about: How spec changes are proposed, reviewed, and decided.

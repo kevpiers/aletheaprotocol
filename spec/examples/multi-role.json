@@ -1,0 +1,55 @@
+{
+  "@context": "https://aletheaprotocol.com/contexts/v0.1",
+  "@type": "AletheaSignatureBundle",
+  "content": {
+    "mediaType": "video/mp4",
+    "fingerprints": {
+      "sha256": "1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b",
+      "phash": [
+        "a8f1e3c79b5d2f04",
+        "a9f2e4c89c5e3f15",
+        "aaf3e5c99d5f4016"
+      ]
+    }
+  },
+  "signatures": [
+    {
+      "@type": "AletheaSignature",
+      "signer": {
+        "identity": "did:nist-ial3:journalist-org-press-001",
+        "identityLevel": "ial3",
+        "identityProvider": "login.gov"
+      },
+      "role": "author",
+      "timestamp": "2026-05-27T15:00:00Z",
+      "signature": {
+        "algorithm": "Ed25519",
+        "value": "Aa1Bb2Cc3Dd4Ee5Ff6Gg7Hh8Ii9Jj0Kk1Ll2Mm3Nn4Oo5Pp6Qq7Rr8Ss9Tt0Uu1Vv2Ww3"
+      },
+      "registry": {
+        "chain": "ethereum-v1",
+        "txHash": "0xb2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3",
+        "blockNumber": 19876543
+      }
+    },
+    {
+      "@type": "AletheaSignature",
+      "signer": {
+        "identity": "did:eidas-fr:witness-456",
+        "identityLevel": "high",
+        "identityProvider": "FranceConnect"
+      },
+      "role": "witness",
+      "timestamp": "2026-05-27T15:02:00Z",
+      "signature": {
+        "algorithm": "Ed25519",
+        "value": "Xx1Yy2Zz3Aa4Bb5Cc6Dd7Ee8Ff9Gg0Hh1Ii2Jj3Kk4Ll5Mm6Nn7Oo8Pp9Qq0Rr1Ss2Tt3"
+      },
+      "registry": {
+        "chain": "ethereum-v1",
+        "txHash": "0xc3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4",
+        "blockNumber": 19876544
+      }
+    }
+  ]
+}
